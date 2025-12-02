@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>minicalcul</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>mini calculatrice</h1>
+      <hr />
+    </header>
+    <section>
+      <form action="">
+        <label for="nb1">nombre 1</label>
+        <input type="text" id="nb1" />
+        <br /><br />
+        <label for="nb2">nombre 2</label>
+        <input type="text" id="nb2" />
+        <br /><br />
+      </form>
+    </section>
+    <nav>
+      <form action="">
+        <ul>
+          <li> <input type="button" value="+" onclick="add()"        class="buttomm"   />            </li>
+          <li> <input type="button" value="-" onclick="sous()"       class="buttomm"     /></li>
+          <li> <input type="button" value="*" onclick="multi()"      class="buttomm" /></li>
+          <li> <input type="button" value="/" onclick="div()"        class="buttomm"   /></li>
+          <li> <input type="button" value="max" onclick="maxii()"    class="buttomm"  /></li>
+          <li> <input type="button" value="min" onclick="minii()"    class="buttomm"  /></li>
+          <li> <input type="button" value="**" onclick="pui()"class="buttomm1"  /></li>
+          <li> <input type="reset" value="rénitialiser" class="resin" /></li>
+          <br /><br/>
+        </ul>
+      </form>
+    </nav>
+    <footer>
+      <form action="">
+        <label for="res">resultat:</label>
+        <input type="text" id="res" placeholder="RESULTAT" />
+      </form>
+    </footer>
+  </body>
+</html>
